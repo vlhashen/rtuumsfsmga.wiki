@@ -6,7 +6,7 @@ Buat data yang lama sebelum 1000 itu? Ya, gak bisa diliat kecuali kalo data yang
 
 ## **Landasan Teori**
 
-Untungnya, reddit kowtow ama GDPR, kita bisa minta id data yang disimpen lewat [sini](https://www.reddit.com/settings/data-request), yang ngeharusin kita nunggu 1-2 hari buat diterima. (Pilih data full time)
+Untungnya, reddit kowtow ama GDPR, kita bisa minta id data yang disimpen lewat [sini](https://www.reddit.com/settings/data-request), yang ngeharusin kita nunggu 1-2 hari buat dapet datanya. (Pilih data full time)
 
 ## **Metode Penelitian**
 Nanti kita bakal dikirimi zip yang isinya data keseluruhan, yang kita pengen itu data **saved_comments.csv** sama **saved_posts.csv** yang bentukannya kyk gini.
