@@ -4,7 +4,7 @@ Jadi, reddit ~~jancuk~~ nge-limit data yang disimpen jadi cuma 1000.
 
 Buat data yang lama sebelum 1000 itu? Ya, gak bisa diliat kecuali kalo data yang terbaru dihapus.
 
-## **Latar Belakang**
+## **Landasan Teori**
 
 Untungnya, reddit kowtow ama GDPR, kita bisa minta id data yang disimpen lewat [sini](https://www.reddit.com/settings/data-request), yang ngeharusin kita nunggu 1-2 hari buat diterima. (Pilih data full time)
 
